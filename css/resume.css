@@ -1,0 +1,238 @@
+/* ============================================
+   RESUME PAGE STYLES — Flexbox layout
+   ============================================ */
+
+.resume-hero-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+/* === RESUME LAYOUT (Flexbox as required) === */
+.resume-section { padding: 1rem 0 5rem; }
+
+.resume-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 2.5rem;
+}
+
+/* Sidebar */
+.resume-sidebar {
+  flex: 0 0 260px;
+  position: sticky;
+  top: calc(var(--nav-h) + 1.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Main */
+.resume-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* === BLOCKS === */
+.res-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.res-block-title {
+  font-family: var(--font-display);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* === CONTACT LIST === */
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+}
+
+.contact-icon { flex-shrink: 0; }
+
+.contact-list a {
+  color: var(--text-muted);
+  transition: color 0.2s;
+  word-break: break-all;
+}
+.contact-list a:hover { color: var(--accent); }
+.contact-list span { color: var(--text-muted); }
+
+/* === SKILL TAGS === */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* === EDUCATION SIDEBAR === */
+.res-edu-item { margin-bottom: 1rem; }
+.res-edu-item:last-child { margin-bottom: 0; }
+
+.res-edu-school {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 0.15rem;
+}
+
+.res-edu-deg {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.15rem;
+}
+
+.res-edu-meta {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* === JOB ENTRIES === */
+.res-job {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.res-job:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
+
+.res-job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.res-job-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+  letter-spacing: -0.01em;
+}
+
+.res-job-org {
+  font-size: 0.82rem;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.res-job-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.res-job-date {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.res-bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 0;
+}
+
+.res-bullets li {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.res-bullets li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 0.7rem;
+  top: 3px;
+}
+
+.res-bullets strong { color: var(--text); font-weight: 600; }
+
+/* === LEADERSHIP GRID === */
+.res-leadership-grid {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.res-leadership-item { flex: 1; min-width: 180px; }
+
+.res-leadership-item h3 {
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+}
+
+.res-leadership-role {
+  font-size: 0.78rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.res-leadership-date {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  margin-bottom: 0.5rem;
+}
+
+.res-leadership-desc { font-size: 0.83rem; line-height: 1.6; }
+
+/* === RESPONSIVE === */
+@media (max-width: 860px) {
+  .resume-layout {
+    flex-direction: column;
+  }
+  .resume-sidebar {
+    flex: none;
+    width: 100%;
+    position: static;
+  }
+  .skill-tags { gap: 0.35rem; }
+}
+
+@media (max-width: 540px) {
+  .res-job-header { flex-direction: column; }
+  .res-job-meta { align-items: flex-start; text-align: left; }
+  .resume-hero-row { flex-direction: column; align-items: flex-start; }
+}

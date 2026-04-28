@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Abdikarim Farah</title>
+  <meta name="description" content="Get in touch with Abdikarim Farah — open to IT, security, and information systems opportunities.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">AF<span>.</span></a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- PAGE HERO -->
+    <div class="page-hero container">
+      <p class="section-label anim-up">Let's Connect</p>
+      <h1 class="anim-up anim-up-1">Get In Touch</h1>
+      <p class="anim-up anim-up-2">
+        Open to full-time roles, internships, and conversations about IT, cybersecurity, 
+        and information systems.
+      </p>
+    </div>
+
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <h2 id="contact-heading" class="sr-only">Contact Information and Form</h2>
+        <div class="contact-layout">
+
+          <!-- Info column -->
+          <div class="contact-info">
+
+            <!-- Direct contact -->
+            <div class="info-block card">
+              <h3>Direct Contact</h3>
+              <ul class="info-list" role="list">
+                <li>
+                  <div class="info-icon" aria-hidden="true">✉</div>
+                  <div>
+                    <p class="info-label">Email</p>
+                    <a href="mailto:abdikarimfarah03@gmail.com" class="info-value">
+                      abdikarimfarah03@gmail.com
+                    </a>
+                  </div>
+                </li>
+                <li>
+                  <div class="info-icon" aria-hidden="true">📞</div>
+                  <div>
+                    <p class="info-label">Phone</p>
+                    <a href="tel:+16194308649" class="info-value">(619) 430-8649</a>
+                  </div>
+                </li>
+                <li>
+                  <div class="info-icon" aria-hidden="true">📍</div>
+                  <div>
+                    <p class="info-label">Location</p>
+                    <span class="info-value">San Diego, CA</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Social -->
+            <div class="info-block card">
+              <h3>Online Profiles</h3>
+              <div class="social-links" role="list">
+                <a href="https://www.linkedin.com/in/abdikarim-farah-56000b267/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-link" role="listitem" aria-label="LinkedIn profile">
+                  <div class="social-icon linkedin" aria-hidden="true">in</div>
+                  <div>
+                    <p class="social-name">LinkedIn</p>
+                    <p class="social-handle">Abdikarim Farah</p>
+                  </div>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/"
+                   target="_blank" rel="noopener noreferrer"
+                   class="social-link" role="listitem" aria-label="GitHub profile (placeholder)">
+                  <div class="social-icon github" aria-hidden="true">⌥</div>
+                  <div>
+                    <p class="social-name">GitHub</p>
+                    <p class="social-handle">@abdikarimfarah</p>
+                  </div>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Availability -->
+            <div class="availability-card card">
+              <div class="avail-dot" aria-hidden="true"></div>
+              <div>
+                <p class="avail-title">Currently Available</p>
+                <p class="avail-sub">Open to full-time roles and internships starting Dec 2026 or earlier.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap card" aria-label="Contact form">
+            <h3>Send a Message</h3>
+            <p class="form-subtext">I typically respond within 24 hours.</p>
+
+            <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="fname" name="fname" placeholder="Jane" autocomplete="given-name" required aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="lname" name="lname" placeholder="Smith" autocomplete="family-name" required aria-required="true">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" required aria-required="true">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span aria-hidden="true">*</span></label>
+                <select id="subject" name="subject" required aria-required="true">
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="job">Job Opportunity</option>
+                  <option value="internship">Internship</option>
+                  <option value="collab">Collaboration</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" rows="5"
+                  placeholder="Hi Abdikarim, I'd like to connect about…"
+                  required aria-required="true"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary form-submit" id="form-submit">
+                Send Message →
+              </button>
+
+              <p class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+                ✓ Message sent! I'll get back to you soon.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <p>© 2025 Abdikarim Farah · San Diego, CA</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.linkedin.com/in/abdikarim-farah-56000b267/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

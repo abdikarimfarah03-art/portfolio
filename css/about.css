@@ -1,0 +1,227 @@
+ /* ============================================
+   ABOUT PAGE STYLES
+   ============================================ */
+
+/* === BIO SECTION === */
+.bio-section { padding: 4rem 0; }
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* Photo & quick facts card */
+.bio-photo-wrap { position: sticky; top: calc(var(--nav-h) + 2rem); }
+
+.bio-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #0f3460 50%, #162447 100%);
+  border: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.bio-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 30%, rgba(255, 0, 0, 0.12) 0%, transparent 60%);
+}
+
+.photo-initials {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--accent);
+  position: relative;
+  z-index: 1;
+}
+
+.bio-quick-facts {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.quick-fact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;s
+}
+
+.qf-label {
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.quick-fact span:last-child { color: var(--text); font-weight: 500; }
+
+/* Bio text */
+.bio-text h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.bio-text p {
+  margin-bottom: 1.25rem;
+  font-size: 0.97rem;
+  line-height: 1.75;
+}
+
+.bio-ctas {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+/* === EDUCATION === */
+.edu-section { padding: 4rem 0; }
+
+.edu-section h2 {
+  margin-bottom: 2.5rem;
+  margin-top: 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+.edu-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.edu-item { position: relative; }
+
+.edu-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.edu-dot {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+
+.edu-header > div:nth-child(2) { flex: 1; }
+
+.edu-header h3 { font-size: 1.05rem; margin-bottom: 0.15rem; }
+
+.edu-degree { font-size: 0.85rem; color: var(--text-muted); }
+
+.edu-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
+.edu-gpa {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.edu-detail { font-size: 0.88rem; padding-left: 1.6rem; }
+
+/* === LEADERSHIP === */
+.leadership-section { padding: 4rem 0; }
+
+.leadership-section h2 {
+  margin-bottom: 2.5rem;
+  margin-top: 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.leadership-icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.leadership-card h3 { font-size: 1.05rem; margin-bottom: 0.25rem; }
+
+.leadership-org {
+  font-size: 0.78rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.leadership-card p { font-size: 0.88rem; line-height: 1.65; }
+
+/* === VALUES === */
+.values-section { padding: 4rem 0; }
+
+.values-section h2 {
+  margin-bottom: 2.5rem;
+  margin-top: 0.25rem;
+  letter-spacing: -0.02em;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.value-item { position: relative; }
+
+.value-num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--border-light);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.value-item h3 { font-size: 1rem; margin-bottom: 0.5rem; color: var(--text); }
+.value-item p { font-size: 0.85rem; line-height: 1.65; }
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .bio-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .bio-photo-wrap { position: static; }
+  .bio-photo { max-width: 250px; }
+}
+
+@media (max-width: 600px) {
+  .edu-header { flex-direction: column; }
+  .edu-meta { align-items: flex-start; }
+  .edu-detail { padding-left: 0; }
+}
